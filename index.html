@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>곽요셉 이펙트 포트폴리오</title>
+  <meta name="description" content="곽요셉 실시간 게임 이펙트 포트폴리오. 화염탄 공격, 창 캐릭터 불 스킬, 통합 셰이더, 이펙트 편집 툴 VFX Studio.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@500;800&family=IBM+Plex+Sans+KR:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+  <a class="skip" href="#reel">본문으로 건너뛰기</a>
+
+  <main>
+    <!-- 첫 화면 -->
+    <section class="hero" id="intro" aria-label="소개">
+      <div class="hero__frame">
+        <video class="hero__video" src="media/hero_w13.mp4" poster="media/hero_w13_poster.jpg"
+               autoplay muted loop playsinline preload="auto" aria-label="창을 든 캐릭터의 불 스킬"></video>
+        <div class="hero__shade" aria-hidden="true"></div>
+      </div>
+      <div class="hero__text">
+        <h1 class="hero__name">곽요셉</h1>
+        <p class="hero__role">실시간 게임 이펙트</p>
+        <ul class="hero__tags" aria-label="사용 도구">
+          <li>Unity Particle System</li><li>Timeline</li><li>Shader Graph</li><li>툴 개발</li>
+        </ul>
+        <p class="hero__lead">모바일 전투에서 잘 읽히는 이펙트를 목표로, 셰이더와 편집 툴까지 직접 만들어 씁니다.</p>
+        <p class="hero__id">3D 게임 그래픽 포트폴리오, 202213163</p>
+      </div>
+    </section>
+
+    <!-- 릴 -->
+    <section class="sec" id="reel" data-nav="릴" aria-labelledby="reel-title">
+      <header class="sec__head">
+        <h2 class="sec__title" id="reel-title">릴</h2>
+        <p class="sec__lead">화염탄 공격과 창 캐릭터 불 스킬. 불 스킬 부분에 소리가 있습니다.</p>
+      </header>
+      <figure class="shot shot--full player">
+        <video data-src="media/reel.mp4" poster="media/reel.jpg" muted loop playsinline aria-label="화염탄 공격과 창 캐릭터 불 스킬을 이어 붙인 영상, 소리 있음"></video>
+        <button class="player__sound" type="button" data-sound aria-pressed="false">소리 켜기</button>
+        <figcaption>1920x1080, 16.2초</figcaption>
+      </figure>
+    </section>
+
+    <!-- 작품 1: 화염탄 공격 -->
+    <section class="sec work" id="fireball" data-nav="화염탄 공격" aria-labelledby="fireball-title">
+      <header class="sec__head">
+        <h2 class="sec__title" id="fireball-title">화염탄 공격</h2>
+        <p class="sec__lead">힘을 모아 화염탄을 연달아 쏘고, 마지막 큰 구체가 표적에서 돔으로 터진 뒤 바닥에 크랙을 남기는 마법 공격입니다.</p>
+        <dl class="spec">
+          <div><dt>구성</dt><dd>차징, 연사와 일제 사격, 대형 구체, 돔 폭발, 바닥 크랙</dd></div>
+          <div><dt>엔진</dt><dd>Unity, Particle System, Timeline</dd></div>
+          <div><dt>길이</dt><dd>11.3초</dd></div>
+        </dl>
+      </header>
+
+      <figure class="shot shot--full">
+        <video data-src="media/w10_warmup.mp4" poster="media/w10_warmup.jpg" muted loop playsinline aria-label="차징, 투사체, 돔 폭발, 바닥 크랙으로 이어지는 화염탄 공격 전체"></video>
+        <figcaption>최종본 v11, 1280x720</figcaption>
+      </figure>
+
+      <div class="part">
+        <h3 class="part__title">타이밍 브레이크다운</h3>
+        <p class="part__note">11.3초 안에서 각 층이 나오고 사라지는 지점입니다.</p>
+        <ol class="beats">
+          <li class="beat"><img src="media/w10_f1.jpg" alt="" loading="lazy"><p><b>1.2초</b> 시작 섬광</p></li>
+          <li class="beat"><img src="media/w10_f2.jpg" alt="" loading="lazy"><p><b>2.4초</b> 차징, 불꽃이 감겨 들어옴</p></li>
+          <li class="beat"><img src="media/w10_f3.jpg" alt="" loading="lazy"><p><b>3.4초</b> 차징 완료, 구체가 밝아짐</p></li>
+          <li class="beat"><img src="media/w10_f4.jpg" alt="" loading="lazy"><p><b>4.3초</b> 발사, 트레일이 따라감</p></li>
+          <li class="beat"><img src="media/w10_f5.jpg" alt="" loading="lazy"><p><b>5.3초</b> 적중 직전</p></li>
+          <li class="beat"><img src="media/w10_f6.jpg" alt="" loading="lazy"><p><b>6.6초</b> 돔 폭발</p></li>
+          <li class="beat"><img src="media/w10_f7.jpg" alt="" loading="lazy"><p><b>8.0초</b> 폭발 정점, 옆으로 번개가 뻗음</p></li>
+          <li class="beat"><img src="media/w10_f8.jpg" alt="" loading="lazy"><p><b>9.3초</b> 바닥 크랙</p></li>
+        </ol>
+      </div>
+
+      <div class="part">
+        <h3 class="part__title">설계와 준비</h3>
+        <div class="split">
+          <div class="split__text">
+            <p class="part__note">투사체를 꼬리, 머리, 불씨 세 층으로 나누고, 차징을 앞에 붙였습니다. 캐릭터와 표적 사이 거리, 카메라 높이를 먼저 잡은 뒤 그 위에 연출을 얹었습니다.</p>
+            <p class="part__note">Unreal에서 주로 작업하다 Unity로 옮겨 와서, 꼬리에 쓸 Trail Renderer와 불 파티클을 먼저 따로 연습했습니다.</p>
+            <div class="tree" aria-label="투사체 이펙트 구조">
+              <div class="tree__root">투사체 이펙트</div>
+              <div class="tree__kids">
+                <div class="tree__node">차징</div>
+                <div class="tree__node">투사체
+                  <ol class="tree__layers">
+                    <li>trail <span>지나간 자리를 남기는 꼬리</span></li>
+                    <li>head <span>가장 밝은 머리</span></li>
+                    <li>particle <span>튀는 불씨</span></li>
+                  </ol>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="split__media">
+            <figure class="shot"><video data-src="media/w03_blocking.mp4" poster="media/w03_blocking.jpg" muted loop playsinline aria-label="캐릭터와 표적 배치"></video>
+              <figcaption>캐릭터와 표적 배치</figcaption></figure>
+            <figure class="shot"><video data-src="media/w02_refs.mp4" poster="media/w02_refs.jpg" muted loop playsinline aria-label="불 속성 레퍼런스"></video>
+              <figcaption>레퍼런스. 운석, 폭발, 차지 투사체, 탑뷰 전투 이펙트</figcaption></figure>
+            <div class="pair">
+              <figure class="shot"><video data-src="media/w05_trail.mp4" poster="media/w05_trail.jpg" muted loop playsinline aria-label="Trail Renderer 연습"></video>
+                <figcaption>Trail Renderer 연습</figcaption></figure>
+              <figure class="shot"><video data-src="media/w05_fire.mp4" poster="media/w05_fire.jpg" muted loop playsinline aria-label="불 조각 파티클 연습"></video>
+                <figcaption>불 조각 파티클 연습</figcaption></figure>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="part">
+        <h3 class="part__title">1차 구현과 최종본</h3>
+        <p class="part__note">중간 제출 뒤 폭발, 크랙, 트레일을 다시 디자인했습니다.</p>
+        <div class="pair">
+          <figure class="shot"><video data-src="media/w07_hit.mp4" poster="media/w07_hit.jpg" muted loop playsinline aria-label="1차 구현: 발사, 비행, 적중 폭발"></video>
+            <figcaption>1차 구현, 중간 제출</figcaption></figure>
+          <figure class="shot"><video data-src="media/w10_warmup.mp4" poster="media/w10_warmup.jpg" muted loop playsinline aria-label="최종본 v11"></video>
+            <figcaption>최종본 v11</figcaption></figure>
+        </div>
+      </div>
+
+      <!-- 돔 수정 과정: 스크롤하면 버전이 차례로 바뀐다 -->
+      <div class="revpin" id="dome-rev" data-rev>
+        <div class="revpin__stick">
+          <div class="revpin__head">
+            <h3 class="revpin__title">돔 폭발 수정 과정</h3>
+            <p class="revpin__lead">모두 같은 8.0초 장면입니다. 돔의 색과 텍스처를 바꿔 가며 불 폭발로 다듬었습니다. 11개 버전 가운데 달라진 지점 5개입니다.</p>
+          </div>
+          <div class="revpin__stage">
+            <img src="media/rev_v1.jpg" alt="v1: 노란 유리 같은 돔" loading="lazy" width="1280" height="720" data-rev-img>
+            <img src="media/rev_v3.jpg" alt="v3: 붉은 결이 들어간 돔" loading="lazy" width="1280" height="720" data-rev-img>
+            <img src="media/rev_v6.jpg" alt="v6: 진한 주황 몸체의 돔" loading="lazy" width="1280" height="720" data-rev-img>
+            <img src="media/rev_v10.jpg" alt="v10: 옆 불꽃이 분홍빛인 돔" loading="lazy" width="1280" height="720" data-rev-img>
+            <img src="media/rev_v11.jpg" alt="v11: 최종본" loading="lazy" width="1280" height="720" data-rev-img>
+          </div>
+          <ol class="revpin__list">
+            <li data-rev-item><b>v1</b> 노란 유리 같은 돔, 가운데에 빛이 뭉쳐 있음</li>
+            <li data-rev-item><b>v3</b> 돔 표면에 붉은 결을 넣음</li>
+            <li data-rev-item><b>v6</b> 몸체를 진한 주황으로, 결을 굵게</li>
+            <li data-rev-item><b>v10</b> 옆으로 뻗는 불꽃 색을 바꿔 봄</li>
+            <li data-rev-item><b>v11</b> 옆 불꽃을 다시 주황으로, 최종본</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- 작품 2: 창 캐릭터 불 스킬 -->
+    <section class="sec work" id="skill" data-nav="불 스킬" aria-labelledby="skill-title">
+      <header class="sec__head">
+        <h2 class="sec__title" id="skill-title">창 캐릭터 불 스킬</h2>
+        <p class="sec__lead">창을 든 캐릭터가 몸을 돌리며 불꽃을 모으고, 화염구를 던져 바닥을 불길로 덮습니다.</p>
+        <dl class="spec">
+          <div><dt>구성</dt><dd>회전하며 불꽃 모으기, 화염구 투척, 불길 벽</dd></div>
+          <div><dt>길이</dt><dd>5.3초, 60fps, 소리 있음</dd></div>
+        </dl>
+      </header>
+      <figure class="shot shot--full player">
+        <video data-src="media/w13_skill.mp4" poster="media/hero_w13_poster.jpg" muted loop playsinline aria-label="창을 든 캐릭터의 불 스킬, 소리 있음"></video>
+        <button class="player__sound" type="button" data-sound aria-pressed="false">소리 켜기</button>
+        <figcaption>1920x1080</figcaption>
+      </figure>
+    </section>
+
+    <!-- 셰이더 -->
+    <section class="sec" id="shader" data-nav="셰이더" aria-labelledby="shader-title">
+      <header class="sec__head">
+        <h2 class="sec__title" id="shader-title">이펙트 통합 셰이더</h2>
+        <p class="sec__lead">이펙트마다 셰이더를 새로 만들지 않도록 필요한 기능을 하나의 셰이더 그래프에 모아 처음부터 작성했습니다. 머티리얼에서 값만 바꿔 여러 이펙트에 씁니다.</p>
+      </header>
+      <figure class="shot shot--full">
+        <img src="media/w04_shader.jpg" alt="통합 셰이더 노드 그래프 전체" width="1509" height="824" loading="lazy">
+        <figcaption>Shader Graph 노드 전체</figcaption>
+      </figure>
+    </section>
+
+    <!-- 툴: VFX Studio -->
+    <section class="studio" id="studio" data-nav="VFX Studio" aria-labelledby="studio-title">
+      <div class="studio__inner">
+        <h2 class="studio__title" id="studio-title">VFX Studio</h2>
+        <p class="studio__lead">Unity에서 만든 이펙트를 브라우저에서 재생하면서 메시 위에 바로 그려 텍스처를 고치고, 결과를 다시 Unity로 내보내는 편집 툴입니다. 수정할 때마다 Unity를 오가던 시간을 줄이려고 만들었습니다.</p>
+        <dl class="spec spec--studio">
+          <div><dt>형태</dt><dd>웹 툴, Unity 씬과 Timeline 파일을 주고받음</dd></div>
+          <div><dt>기술</dt><dd>TypeScript, React, three.js</dd></div>
+          <div><dt>개발</dt><dd>개인 개발</dd></div>
+        </dl>
+
+        <!-- 강조: 메시에 직접 그리기 -->
+        <div class="paint">
+          <h3 class="paint__title">메시에 직접 그리기</h3>
+          <p class="paint__lead">재생 중인 이펙트의 메시 표면에 브러시를 대면, 그 획이 UV를 따라 텍스처의 같은 자리에 그려집니다. 텍스처 파일을 따로 열지 않고 화면에서 보이는 모습 그대로 고칩니다.</p>
+          <figure class="paint__main">
+            <video data-src="media/st_paint-mesh.mp4" poster="media/st_paint-mesh.jpg" muted loop playsinline aria-label="왼쪽 구체 메시에 하늘색과 노란 물결을 그리면 오른쪽 텍스처에도 같은 획이 생기는 화면"></video>
+            <figcaption><span>왼쪽: 화면 속 구체 메시에 그은 획</span><span>오른쪽: 같은 획이 들어간 텍스처</span><span>3.5배속, 예시 파일 화면</span></figcaption>
+          </figure>
+          <div class="pair">
+            <figure class="shot"><video data-src="media/st_06-texture-paint.mp4" poster="media/st_06-texture-paint.jpg" muted loop playsinline aria-label="툴 전체 화면에서 구체에 브러시질하는 모습"></video>
+              <figcaption>툴 전체 화면. 예시 파일</figcaption></figure>
+            <figure class="shot"><video data-src="media/w06_studio.mp4" poster="media/w06_studio.jpg" muted loop playsinline aria-label="재생 중인 폭발 이펙트의 텍스처에 브러시질"></video>
+              <figcaption>재생 중인 폭발 이펙트의 텍스처에 브러시질</figcaption></figure>
+          </div>
+        </div>
+
+        <h3 class="studio__sub">그 밖의 기능</h3>
+        <p class="studio__note">1~4번은 화염탄 공격 이펙트를 툴에 넣은 화면, 5번은 예시 파일 화면입니다.</p>
+        <div class="tour" data-tour>
+          <ol class="tour__steps">
+          <li class="tour__step" data-tour-step>
+            <h3>Unity 씬 가져오기</h3><p>Unity에서 내보낸 씬 파일을 넣으면 원본 Timeline이 그대로 열리고, 원본 카메라 시점으로 재생됩니다.</p>
+            <video class="tour__inline" data-src="media/st_01-import.mp4" poster="media/st_01-import.jpg" muted loop playsinline aria-label="Unity 씬 가져오기"></video>
+          </li>
+          <li class="tour__step" data-tour-step>
+            <h3>원본 카메라로 재생</h3><p>화염탄 발사, 큰 구체, 돔 폭발이 Unity Timeline과 같은 시간 순서로 재생됩니다.</p>
+            <video class="tour__inline" data-src="media/st_02-playback.mp4" poster="media/st_02-playback.jpg" muted loop playsinline aria-label="원본 카메라로 재생"></video>
+          </li>
+          <li class="tour__step" data-tour-step>
+            <h3>앞뒤로 훑어보기</h3><p>Timeline 눈금자를 끌면 이펙트가 그 순간의 모습으로 바로 바뀝니다.</p>
+            <video class="tour__inline" data-src="media/st_03-scrub.mp4" poster="media/st_03-scrub.jpg" muted loop playsinline aria-label="앞뒤로 훑어보기"></video>
+          </li>
+          <li class="tour__step" data-tour-step>
+            <h3>파티클별로 펼쳐 보기</h3><p>묶음을 펼치면 안에 든 파티클이 각각 언제 나오는지 막대로 보이고, 체크를 끄면 그 파티클만 화면에서 빠집니다.</p>
+            <video class="tour__inline" data-src="media/st_04-particle-rows.mp4" poster="media/st_04-particle-rows.jpg" muted loop playsinline aria-label="파티클별로 펼쳐 보기"></video>
+          </li>
+          <li class="tour__step" data-tour-step>
+            <h3>Unity로 내보내기</h3><p>고친 Timeline과 필요한 파일을 Unity용 Timeline 파일로 내보냅니다.</p><p class="tour__sample">예시 파일 화면</p>
+            <video class="tour__inline" data-src="media/st_07-export.mp4" poster="media/st_07-export.jpg" muted loop playsinline aria-label="Unity로 내보내기"></video>
+          </li>
+          </ol>
+          <div class="tour__stage" aria-hidden="true">
+          <video data-tour-src="media/st_01-import.mp4" poster="media/st_01-import.jpg" muted loop playsinline preload="none"></video>
+          <video data-tour-src="media/st_02-playback.mp4" poster="media/st_02-playback.jpg" muted loop playsinline preload="none"></video>
+          <video data-tour-src="media/st_03-scrub.mp4" poster="media/st_03-scrub.jpg" muted loop playsinline preload="none"></video>
+          <video data-tour-src="media/st_04-particle-rows.mp4" poster="media/st_04-particle-rows.jpg" muted loop playsinline preload="none"></video>
+          <video data-tour-src="media/st_07-export.mp4" poster="media/st_07-export.jpg" muted loop playsinline preload="none"></video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 제작 과정 -->
+    <section class="sec process" id="process" data-nav="제작 과정" aria-labelledby="process-title">
+      <header class="sec__head">
+        <h2 class="sec__title" id="process-title">제작 과정</h2>
+        <p class="sec__lead">한 학기 15주 동안의 목표와 계획, 그리고 실제로 어떻게 진행했는지입니다.</p>
+      </header>
+
+      <div class="part">
+        <h3 class="part__title">목표 회사</h3>
+        <p class="part__note">캐주얼, 서브컬처 스타일의 모바일 게임을 만드는 곳을 골랐습니다. 엔진이 Unity와 UE5로 나뉘어 두 엔진 모두에서 구현하는 것을 목표로 잡았습니다.</p>
+        <table class="tbl tbl--companies">
+          <thead><tr><th scope="col">회사</th><th scope="col">프로젝트</th><th scope="col">장르</th><th scope="col">엔진, 플랫폼</th><th scope="col">모집 분야</th></tr></thead>
+          <tbody>
+            <tr><td>넥슨게임즈</td><td>프로젝트 RX</td><td>액션</td><td>UE5, 모바일</td><td>전 분야</td></tr>
+            <tr><td>스튜디오비사이드</td><td>스타세이비어</td><td>수집형 육성</td><td>Unity, 모바일</td><td>이펙트, FX</td></tr>
+            <tr><td>빅게임스튜디오</td><td>블랙클로버</td><td>RPG</td><td>UE5, 모바일</td><td>이펙트</td></tr>
+            <tr><td>게임듀오</td><td>아처키우기</td><td>RPG</td><td>Unity, 모바일</td><td>이펙트</td></tr>
+            <tr><td>Crescent-O</td><td>나노마신</td><td>RPG</td><td>Unity, 모바일</td><td>연출, 이펙트</td></tr>
+            <tr><td>디셉션 엔진</td><td>크로노 아크</td><td>덱빌딩 턴제</td><td>Unity, PC</td><td>이펙트</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="part">
+        <h3 class="part__title">담으려는 작품 범위</h3>
+        <p class="part__note">학기 초에 세운 전체 범위입니다. 이번 학기에는 마법 투사체와 캐릭터 스킬을 완성했습니다.</p>
+        <table class="tbl tbl--plan">
+          <thead><tr><th scope="col">작품</th><th scope="col">구성</th><th scope="col">연출, 기술</th></tr></thead>
+          <tbody>
+            <tr><td>근접·검 캐릭터</td><td>평타 3타, 대시, 스킬, 궁극기</td><td>검기, 트레일, 잔상, 히트, 충격파, 타격 타이밍</td></tr>
+            <tr><td>마법·원거리 캐릭터</td><td>투사체, 범위기, 버프, 궁극기</td><td>Projectile, Beam, AoE, Dissolve, Distortion, Decal</td></tr>
+            <tr><td>보스·몬스터</td><td>차징, 장판 예고, 공격, 피격, 사망</td><td>Telegraph, 대형 임팩트, Ground Crack, 파편, 연기</td></tr>
+            <tr><td>궁극기·컷씬</td><td>컷인, 화면 전환, 피니시</td><td>카메라, Post Process, Screen FX, 사운드 싱크</td></tr>
+            <tr><td>환경</td><td>불, 연기, 안개, 바람, 마법 오브젝트</td><td>Loop, 라이팅 연계, 공간감, 모바일 최적화</td></tr>
+            <tr><td>UI·화면</td><td>히트 플래시, 버프, 스킬 강조, 화면 전환</td><td>2D Flipbook, Mask, Distortion, 전투 가독성</td></tr>
+            <tr><td>셰이더·머티리얼</td><td>Dissolve, Fresnel, UV 왜곡, Vertex</td><td>재사용 가능한 마스터 머티리얼, 파라미터화</td></tr>
+            <tr><td>소스 제작</td><td>Mesh, Flipbook, Noise, Mask</td><td>Photoshop, Substance, Blender로 직접 제작</td></tr>
+            <tr><td>엔진 구현·최적화</td><td>Niagara, Unity Particle System</td><td>Overdraw, LOD, Spawn 제어, 모바일 성능</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <div class="part">
+        <h3 class="part__title">계획과 실제 일정</h3>
+        <p class="part__note">학기 초에 세운 계획과 주간 점검에 남긴 실제 진행을 주차별로 나란히 놓았습니다. 7주차는 중간 제출, 14~15주차는 기말 제출입니다.</p>
+        <table class="tbl tbl--sched">
+          <thead><tr><th scope="col">주차</th><th scope="col">계획</th><th scope="col">실제 진행</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">1</th><td>포폴 계획 수립</td><td>목표 회사, 작품 범위, 15주 일정 수립 <span class="tag tag--same">계획대로</span></td></tr>
+            <tr><th scope="row">2</th><td>제작 관련 레퍼런스 수집</td><td>레퍼런스 수집, 투사체 구조 설계 <span class="tag tag--early">3주차 일을 앞당김</span></td></tr>
+            <tr><th scope="row">3</th><td>이펙트 콘셉트, 연출 구조 설계</td><td>캐릭터와 표적 블로킹 <span class="tag tag--early">4주차 일을 앞당김</span></td></tr>
+            <tr><th scope="row">4</th><td>Blocking (형태, 스케일, 타이밍)</td><td>통합 셰이더 작성 <span class="tag tag--early">6주차 일을 앞당김</span></td></tr>
+            <tr><th scope="row">5</th><td>Texture, Flipbook, Mask 소스 제작</td><td>Unity Trail Renderer, 불 파티클 연습 <span class="tag tag--new">계획에 없던 일</span></td></tr>
+            <tr><th scope="row">6</th><td>Mesh, Shader, Material 제작</td><td>편집 툴 VFX Studio 제작 <span class="tag tag--new">계획에 없던 일</span></td></tr>
+            <tr class="is-exam"><th scope="row">7</th><td>1차 이펙트 구현과 중간 제출</td><td>1차 구현, 중간 제출 <span class="tag tag--same">계획대로</span></td></tr>
+            <tr><th scope="row">8</th><td>메인 Particle 디테일 제작</td><td>폭발, 크랙, 트레일을 다시 디자인해 화염탄 공격 완성 <span class="tag tag--early">9주차 일(Trail, Impact)까지 함께</span></td></tr>
+            <tr><th scope="row">9</th><td>보조 Particle, Trail, Impact 추가</td><td>8주차와 같은 영상 제출 <span class="tag tag--none">새 제출물 없음</span></td></tr>
+            <tr><th scope="row">10</th><td>Shader, Material 디테일과 왜곡 표현</td><td>8주차와 같은 영상 제출 <span class="tag tag--none">새 제출물 없음</span></td></tr>
+            <tr><th scope="row">11</th><td>색상, 밝기, 실루엣, 가독성 조정</td><td><span class="tag tag--none">점검 기록 없음</span></td></tr>
+            <tr><th scope="row">12</th><td>타이밍, 속도, 밀도 Polishing</td><td><span class="tag tag--none">점검 기록 없음</span></td></tr>
+            <tr><th scope="row">13</th><td>최적화 (Overdraw, Spawn, LOD)와 오류 수정</td><td>창 캐릭터 불 스킬 <span class="tag tag--new">계획에 없던 일</span></td></tr>
+            <tr class="is-exam"><th scope="row">14</th><td>최종 연출, 카메라, 사운드 싱크</td><td><span class="tag tag--later">남은 주</span></td></tr>
+            <tr class="is-exam"><th scope="row">15</th><td>Capture, Breakdown, 포트폴리오 정리</td><td><span class="tag tag--later">남은 주</span></td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <footer class="end">
+      <p class="end__name">곽요셉</p>
+      <p class="end__meta">실시간 게임 이펙트<br>3D 게임 그래픽 포트폴리오, 202213163</p>
+      <p class="end__contact">연락처 <a href="tel:010-5752-6337">010-5752-6337</a></p>
+      <a class="end__top" href="#intro">처음으로</a>
+    </footer>
+  </main>
+
+  <!-- 화면 아래 고정: 목차 -->
+  <nav class="dock" aria-label="목차">
+    <ol class="dock__list" data-dock></ol>
+  </nav>
+
+  <script src="vendor/gsap.min.js"></script>
+  <script src="vendor/ScrollTrigger.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
