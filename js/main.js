@@ -48,22 +48,6 @@
   }, { rootMargin: "200px 0px" });
   vids.forEach((v) => io.observe(v));
 
-  // 소리 켜기 / 끄기 (누를 때만 소리가 난다). 하나를 켜면 다른 영상 소리는 끈다.
-  const soundBtns = [...document.querySelectorAll("[data-sound]")];
-  const setSound = (btn, on) => {
-    const v = btn.parentElement.querySelector("video");
-    if (!v.src) v.src = v.dataset.src;
-    v.muted = !on;
-    if (on) { v.currentTime = 0; v.play().catch(() => {}); }
-    btn.setAttribute("aria-pressed", String(on));
-    btn.textContent = on ? "소리 끄기" : "소리 켜기";
-  };
-  soundBtns.forEach((btn) => btn.addEventListener("click", () => {
-    const on = btn.getAttribute("aria-pressed") !== "true";
-    if (on) soundBtns.forEach((o) => { if (o !== btn && o.getAttribute("aria-pressed") === "true") setSound(o, false); });
-    setSound(btn, on);
-  }));
-
   // VFX Studio 기능 둘러보기: 화면 가운데에 온 설명에 맞춰 오른쪽 영상이 바뀐다 (넓은 화면)
   document.querySelectorAll("[data-tour]").forEach((tour) => {
     const steps = [...tour.querySelectorAll("[data-tour-step]")];

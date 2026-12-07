@@ -161,16 +161,6 @@ a { color: var(--select); }
 .revpin__list li.is-on { border-left-color: var(--select); color: var(--bone); }
 .revpin__list li.is-on b { color: var(--select); }
 
-/* 소리 켜기 */
-.player { position: relative; }
-.player__sound {
-  position: absolute; right: 14px; top: 14px;
-  font: 500 14px/1 var(--sans); color: var(--bone);
-  background: rgba(30, 33, 40, 0.82); border: 1px solid var(--rule); border-radius: 4px;
-  padding: 10px 14px; min-height: 40px; cursor: pointer;
-}
-.player__sound[aria-pressed="true"] { border-color: var(--select); color: #fff; }
-
 /* ---------- VFX Studio: 강조 구간. 바탕이 툴의 패널 색으로 바뀐다 ---------- */
 .studio {
   margin-top: clamp(96px, 16vh, 180px);
